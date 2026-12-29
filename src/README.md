@@ -8,6 +8,9 @@ Source/Sink 라인 번호를 알 수 없어 자동적으로 사례기반 검색�
 
 현재는 Juliet Data를 이용하여 RAG-DB 및 Source/Sink-DB를 구축할 수 있다. 
 
+
+Slicing을 위한 CPG를 Build한다.
+
 2. slice 
 프로그램을 Slice하여 LLM에게 질의 할 수 있도록 한다. 
 
